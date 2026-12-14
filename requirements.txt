@@ -1,1 +1,5 @@
 python-telegram-bot==22.7
+pycryptodome
+requests
+urllib3
+PySocks
